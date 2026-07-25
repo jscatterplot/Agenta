@@ -1,0 +1,4 @@
+pyaudio
+openai
+deepgram-sdk
+python-dotenv

@@ -1,0 +1,10 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Runtime artifacts
+temp_audio.wav
