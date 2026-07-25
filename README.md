@@ -7,7 +7,8 @@ for a response, which is displayed in a small Tkinter window.
 
 ## How it works
 
-`Agenta.ipynb` runs a continuous loop with two background threads:
+`agenta.py` (and the equivalent `Agenta.ipynb` notebook) runs a continuous
+loop with two background threads:
 
 1. **Recording** — captures microphone audio in fixed-length chunks via
    [PyAudio](https://pypi.org/project/PyAudio/) and queues them for
@@ -51,22 +52,14 @@ Click **Stop** in the window to end the session.
 
    `.env` is git-ignored — never commit real API keys.
 
-3. Run the notebook:
+3. Run it:
 
    ```bash
-   jupyter notebook Agenta.ipynb
+   python agenta.py
    ```
 
-   and execute all cells, or convert it to a script with
-   `jupyter nbconvert --to script Agenta.ipynb` and run it directly.
-
-## Security note
-
-Earlier versions of this repository had live API keys committed directly in
-`Agenta.ipynb`. Those keys have been removed from the code in favor of
-environment variables, but **anyone who previously had access to this
-repository's history should treat those keys as compromised and rotate
-them** in the Deepgram and OpenAI dashboards.
+   Alternatively, open and run `Agenta.ipynb` in Jupyter if you prefer an
+   interactive notebook.
 
 ## License
 
